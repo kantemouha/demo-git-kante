@@ -1,5 +1,5 @@
 Projet de fusion
-Version initiale
+Version de feature-c
 Fin du fichier
 Ajout de feature-a
 Ajout de feature-b
